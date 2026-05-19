@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mongpt": {
+      "command": "npx",
+      "args": ["tsx", "/Users/banou/Documents/ecole/nodejs/nodeai2_step6_hexa_typescript/src/adapters/mcp/server.ts"],
+      "env": {
+        "OLLAMA_URL": "http://localhost:11434",
+        "EMBED_MODEL": "nomic-embed-text"
+      }
+    }
+  }
+}
